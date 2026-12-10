@@ -6,7 +6,7 @@
 
 `Quality Assurance` · `Quality Control` · `Smart Factory` · `Predictive Maintenance`
 
-숭실대학교 기계공학 전공으로, HYUNDAI AI Insight Campus에서 Python과 SQL을 활용한 데이터 분석을 배우고 있습니다. 제조 현장에서 품질 이상과 설비 고장을 조기에 파악하는 데 관심이 있습니다.
+기계공학을 전공하고 HYUNDAI AI Insight Campus에서 Python과 SQL을 활용한 데이터 분석을 배우고 있습니다. 제조 현장에서 품질 이상과 설비 고장을 조기에 파악하는 데 관심이 있습니다.
 
 ### 📊 프로젝트
 
